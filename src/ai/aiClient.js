@@ -1,10 +1,11 @@
 const fs = require('fs');
+const sharp=require('sharp')
 const { GoogleGenerativeAI } = require('@google/generative-ai');
 const AiUsageLog = require('../models/AiUsageLog');
 const logger = require('../utils/logger');
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const CHAT_MODEL = 'gemini-3.1-flash-lite-preview';       // free-tier friendly
+const CHAT_MODEL = 'gemini-3.1-flash-lite';       // free-tier friendly
 const EMBEDDING_MODEL = 'gemini-embedding-001';
 
 const client = GEMINI_API_KEY ? new GoogleGenerativeAI(GEMINI_API_KEY) : null;
@@ -157,8 +158,15 @@ async function analyzeProgressPhoto({ imagePath, mimeType = 'image/jpeg', userId
   try {
     const model = client.getGenerativeModel({ model: CHAT_MODEL });
 
-    const imageBuffer = fs.readFileSync(imagePath);
-    const base64Image = imageBuffer.toString('base64');
+    // Resize + compress before sending — payload chota, upload fast,
+    // Gemini ke liye image tokens bhi kam. Accuracy pe koi asar nahi
+    // padta kyunki hume sirf general visual observation chahiye.
+    const originalBuffer = await fs.promises.readFile(imagePath);
+    const resizedBuffer = await sharp(originalBuffer)
+      .resize(1024, 1024, { fit: 'inside', withoutEnlargement: true })
+      .jpeg({ quality: 80 })
+      .toBuffer();
+    const base64Image = resizedBuffer.toString('base64');
 
     const prompt =
       'Ye ek fitness progress photo hai. General, encouraging, non-judgmental body composition ' +
@@ -168,7 +176,7 @@ async function analyzeProgressPhoto({ imagePath, mimeType = 'image/jpeg', userId
 
     const result = await model.generateContent([
       { text: prompt },
-      { inlineData: { mimeType, data: base64Image } },
+      { inlineData: { mimeType: 'image/jpeg', data: base64Image } },
     ]);
 
     const response = result.response;
