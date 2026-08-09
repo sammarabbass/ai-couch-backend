@@ -33,4 +33,4 @@ userSchema.methods.toSafeObject = function toSafeObject() {
   return obj;
 };
 
-module.exports = mongoose.model('User', userSchema);
+module.exports = mongoose.model('user', userSchema);
