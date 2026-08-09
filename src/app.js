@@ -16,7 +16,10 @@ const routes = require('./routes');
 const app = express();
 
 app.use(helmet());
-app.use(cors({ origin: clientUrl, credentials: true }));
+app.use(cors({
+  origin: ['https://ai-couach-app-production.up.railway.app'],
+}))
+
 app.use(express.json({ limit: '2mb' }));
 app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
