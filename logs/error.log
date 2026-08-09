@@ -1,0 +1,109 @@
+{"level":"error","message":"MongoDB connection failed: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","timestamp":"2026-08-08T20:50:32.334Z"}
+{"level":"error","message":"MongoDB connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017","timestamp":"2026-08-08T20:51:49.785Z"}
+{"level":"error","message":"401 - Invalid email or password - POST /api/v1/auth/login","timestamp":"2026-08-08T21:53:41.219Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T21:54:35.142Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T21:54:45.523Z"}
+{"level":"error","message":"403 - You do not have permission to perform this action - GET /api/v1/images?mine=true","timestamp":"2026-08-08T21:55:14.916Z"}
+{"level":"error","message":"403 - You do not have permission to perform this action - GET /api/v1/images?mine=true","timestamp":"2026-08-08T21:55:15.554Z"}
+{"level":"error","message":"403 - You do not have permission to perform this action - GET /api/v1/images?mine=true","timestamp":"2026-08-08T21:55:26.337Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T21:56:01.736Z"}
+{"level":"error","message":"403 - You do not have permission to perform this action - GET /api/v1/images?mine=true","timestamp":"2026-08-08T21:56:10.994Z"}
+{"level":"error","message":"403 - You do not have permission to perform this action - GET /api/v1/images?mine=true","timestamp":"2026-08-08T21:56:11.432Z"}
+{"level":"error","message":"500 - Internal server error - POST /api/v1/images","timestamp":"2026-08-08T21:56:18.656Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T21:58:34.162Z"}
+{"level":"error","message":"403 - You do not have permission to perform this action - GET /api/v1/images?mine=true","timestamp":"2026-08-08T21:58:52.418Z"}
+{"level":"error","message":"403 - You do not have permission to perform this action - GET /api/v1/images?mine=true","timestamp":"2026-08-08T21:58:52.668Z"}
+{"level":"error","message":"500 - Internal server error - POST /api/v1/images","timestamp":"2026-08-08T21:58:59.704Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T22:16:11.170Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T22:16:11.553Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T22:17:09.203Z"}
+{"level":"error","message":"401 - Authentication token missing - GET /api/v1/auth/me","timestamp":"2026-08-08T22:17:41.658Z"}
+{"level":"error","message":"404 - Route not found: /favicon.ico - GET /favicon.ico","timestamp":"2026-08-08T22:17:42.641Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:18:09.121Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:18:09.349Z"}
+{"level":"error","message":"500 - Internal server error - POST /api/v1/images","timestamp":"2026-08-08T22:18:16.372Z"}
+{"level":"error","message":"401 - Invalid email or password - POST /api/v1/auth/login","timestamp":"2026-08-08T22:26:40.838Z"}
+{"level":"error","message":"401 - Invalid email or password - POST /api/v1/auth/login","timestamp":"2026-08-08T22:27:06.416Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T22:28:00.800Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T22:28:06.695Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:28:09.827Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:28:10.380Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:28:36.390Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:28:37.055Z"}
+{"level":"error","message":"500 - Internal server error - POST /api/v1/images","timestamp":"2026-08-08T22:28:43.087Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:31:22.029Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:31:22.358Z"}
+{"level":"error","message":"500 - Internal server error - POST /api/v1/images","timestamp":"2026-08-08T22:31:30.095Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:39:46.753Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:39:47.516Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:39:58.262Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:40:18.401Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:40:19.163Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T22:40:29.735Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:40:35.947Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:40:36.249Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T22:46:17.547Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T22:46:17.935Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:46:20.185Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:46:20.459Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:46:38.702Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:46:39.333Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:46:49.930Z"}
+{"level":"error","message":"401 - Authentication token missing - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:46:58.227Z"}
+{"level":"error","message":"404 - Route not found: /favicon.ico - GET /favicon.ico","timestamp":"2026-08-08T22:46:59.033Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:57:09.521Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:57:10.026Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:57:13.572Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:57:14.119Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:58:12.102Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:58:12.561Z"}
+{"level":"error","message":"401 - Authentication token missing - GET /api/v1/images?mine=true","timestamp":"2026-08-08T22:58:44.096Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T23:05:25.873Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T23:05:26.331Z"}
+{"level":"error","message":"401 - Authentication token missing - GET /api/v1/images?mine=true","timestamp":"2026-08-08T23:06:09.147Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T23:06:28.079Z"}
+{"level":"error","message":"chat:send failed: 401 Incorrect API key provided: AQ.Ab8RN*****************************************DOig. You can find your API key at https://platform.openai.com/account/api-keys.","timestamp":"2026-08-08T23:10:11.938Z"}
+{"level":"error","message":"chat:send failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.","timestamp":"2026-08-08T23:18:58.798Z"}
+{"level":"error","message":"401 - Authentication token missing - GET /api/v1/chatbot/chats/6a77ad629129ba2e53314c7f/messages","timestamp":"2026-08-08T23:19:05.742Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/progress/summary","timestamp":"2026-08-08T23:20:28.752Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/progress/summary","timestamp":"2026-08-08T23:20:28.917Z"}
+{"level":"error","message":"chat:send failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.","timestamp":"2026-08-08T23:25:20.892Z"}
+{"level":"error","message":"chat:send failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-001:embedContent: [404 Not Found] models/text-embedding-001 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.","timestamp":"2026-08-08T23:27:20.434Z"}
+{"level":"error","message":"401 - Authentication token missing - GET /api/v1/chatbot/chats/6a77ad629129ba2e53314c7f/messages","timestamp":"2026-08-08T23:27:26.845Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T23:35:55.869Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T23:35:56.147Z"}
+{"level":"error","message":"chat:send failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.","timestamp":"2026-08-08T23:36:11.169Z"}
+{"level":"error","message":"chat:send failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent: [404 Not Found] This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.","timestamp":"2026-08-08T23:39:13.746Z"}
+{"level":"error","message":"chat:send failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 59.897179067s. [{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\",\"quotaId\":\"GenerateContentInputTokensPerModelPerMinute-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-2.0-flash\",\"location\":\"global\"}},{\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"}},{\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"}}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"59s\"}]","timestamp":"2026-08-08T23:39:56.522Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T23:54:14.504Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T23:54:14.709Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T23:54:49.866Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-08T23:54:50.096Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:19:05.972Z"}
+{"level":"error","message":"Failed to persist system log: read ECONNRESET","timestamp":"2026-08-09T00:19:21.009Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:19:21.038Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:19:24.390Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:19:24.629Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:39:05.680Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:39:08.499Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:39:09.661Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:39:09.972Z"}
+{"level":"error","message":"401 - Refresh token not recognized - POST /api/v1/auth/refresh","timestamp":"2026-08-09T00:39:10.038Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:39:20.892Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:39:20.966Z"}
+{"level":"error","message":"500 - Internal server error - POST /api/v1/auth/refresh","timestamp":"2026-08-09T00:40:10.479Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:40:18.341Z"}
+{"level":"error","message":"401 - Invalid or expired token - GET /api/v1/auth/me","timestamp":"2026-08-09T00:40:38.370Z"}
+{"level":"error","message":"Failed to persist system log: getaddrinfo ENOTFOUND ac-ewfxqig-shard-00-00.qrttr3f.mongodb.net","timestamp":"2026-08-09T00:40:40.665Z"}
+{"level":"error","message":"500 - Internal server error - POST /api/v1/auth/login","timestamp":"2026-08-09T00:40:46.209Z"}
+{"level":"error","message":"401 - Refresh token not recognized - POST /api/v1/auth/refresh","timestamp":"2026-08-09T00:40:47.759Z"}
+{"level":"error","message":"401 - Invalid email or password - POST /api/v1/auth/login","timestamp":"2026-08-09T00:41:02.333Z"}
+{"level":"error","message":"Failed to write AI usage log: AiUsageLog validation failed: feature: `progress_photo_analysis` is not a valid enum value for path `feature`.","timestamp":"2026-08-09T00:41:58.107Z"}
+{"level":"error","message":"401 - Invalid email or password - POST /api/v1/auth/login","timestamp":"2026-08-09T00:43:31.427Z"}
+{"level":"error","message":"401 - Invalid email or password - POST /api/v1/auth/login","timestamp":"2026-08-09T00:43:35.860Z"}
+{"level":"error","message":"409 - Email already in use - POST /api/v1/auth/register","timestamp":"2026-08-09T00:43:54.917Z"}
+{"level":"error","message":"Failed to write AI usage log: AiUsageLog validation failed: feature: `progress_photo_analysis` is not a valid enum value for path `feature`.","timestamp":"2026-08-09T00:49:41.575Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/auth/me","timestamp":"2026-08-09T00:51:02.745Z"}
+{"level":"error","message":"500 - Internal server error - GET /api/v1/auth/me","timestamp":"2026-08-09T00:51:22.615Z"}
+{"level":"error","message":"Failed to persist system log: getaddrinfo ENOTFOUND ac-ewfxqig-shard-00-00.qrttr3f.mongodb.net","timestamp":"2026-08-09T00:51:32.958Z"}
+{"level":"error","message":"Failed to persist system log: getaddrinfo ENOTFOUND ac-ewfxqig-shard-00-01.qrttr3f.mongodb.net","timestamp":"2026-08-09T00:51:52.658Z"}
